@@ -1,5 +1,5 @@
 [package]
-name = "lps"
+name = "lps-rs"
 version = "0.1.0"
 edition = "2021"
 description = "Pilote Rust (rppal) pour les capteurs de pression ST LPS22DF, LPS25H et LPS331AP — portage de la librairie Arduino Pololu LPS"
